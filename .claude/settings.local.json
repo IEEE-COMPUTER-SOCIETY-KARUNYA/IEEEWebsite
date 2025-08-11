@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(pkill:*)",
+      "Bash(curl:*)",
+      "Bash(DISPLAY=:0 firefox --screenshot=/tmp/ieee_website.png --window-size=1920,1080 http://localhost:8080/preview.html)",
+      "Bash(npm run build:*)",
+      "Bash(cp:*)",
+      "Bash(DISPLAY=:0 firefox --screenshot=/tmp/ieee_website.png --window-size=1920,1080 http://localhost:3000/)",
+      "Bash(DISPLAY=:0 firefox --screenshot=/tmp/ieee_board_section.png --window-size=1920,1080 \"http://localhost:3000/#board\")",
+      "Bash(DISPLAY=:0 firefox --screenshot=/tmp/board_with_images.png --window-size=1920,1080 \"http://localhost:3000\")",
+      "Bash(DISPLAY=:0 firefox --screenshot=/tmp/ieee_3d_fix.png --window-size=1920,1080 \"http://localhost:3000\")"
+    ],
+    "deny": []
+  }
+}
